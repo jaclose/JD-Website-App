@@ -1,0 +1,191 @@
+:root {
+  color-scheme: dark;
+
+  --bg-canvas: #040b14;
+  --bg-0: #07101a;
+  --bg-1: #0b1624;
+  --bg-2: #102033;
+  --bg-3: #13273d;
+  --bg-shell: #16273c;
+  --bg-elevated: #1a2d46;
+  --bg-panel: rgba(13, 26, 42, 0.74);
+  --bg-panel-strong: rgba(15, 30, 48, 0.88);
+  --bg-glass: rgba(15, 30, 48, 0.66);
+  --bg-lacquer: rgba(30, 46, 68, 0.36);
+
+  --bg-canvas-rgb: 4 11 20;
+  --bg-0-rgb: 7 17 29;
+  --bg-1-rgb: 11 22 36;
+  --bg-2-rgb: 16 32 51;
+  --bg-3-rgb: 19 39 61;
+  --bg-shell-rgb: 22 39 60;
+  --bg-elevated-rgb: 26 45 70;
+  --bg-panel-rgb: 13 26 42;
+  --bg-panel-strong-rgb: 15 30 48;
+  --bg-glass-rgb: 15 30 48;
+
+  --text-strong: #f6f1e8;
+  --text-body: #d7e0ea;
+  --text-muted: #a8b8cb;
+  --text-faint: #72839a;
+
+  --text-strong-rgb: 246 241 232;
+  --text-body-rgb: 215 224 234;
+  --text-muted-rgb: 168 184 203;
+  --text-faint-rgb: 114 131 154;
+
+  --brand-royal: #2f5faf;
+  --brand-royal-2: #4a79ca;
+  --brand-silver-blue: #8eafd8;
+  --brand-pale-blue: #d6e3f3;
+
+  --brand-royal-rgb: 47 95 175;
+  --brand-royal-2-rgb: 74 121 202;
+  --brand-silver-blue-rgb: 142 175 216;
+  --brand-pale-blue-rgb: 214 227 243;
+
+  --accent-gold: #b79360;
+  --accent-gold-soft: #d8c18f;
+  --accent-silver: #bec7d4;
+  --accent-silver-bright: #e2e9f1;
+
+  --accent-gold-rgb: 183 147 96;
+  --accent-gold-soft-rgb: 216 193 143;
+  --accent-silver-rgb: 190 199 212;
+  --accent-silver-bright-rgb: 226 233 241;
+
+  --border-soft: rgba(182, 197, 219, 0.14);
+  --border-mid: rgba(214, 227, 243, 0.24);
+  --border-strong: rgba(216, 193, 143, 0.24);
+  --border-soft-rgb: 182 197 219;
+  --border-mid-rgb: 214 227 243;
+  --border-strong-rgb: 216 193 143;
+  --line-ornament-rgb: 150 173 205;
+
+  --glow-blue: rgba(74, 121, 202, 0.2);
+  --glow-gold: rgba(183, 147, 96, 0.1);
+  --glow-ivory: rgba(246, 241, 232, 0.08);
+
+  --success-muted: #6e9d85;
+  --warning-muted: #b99a63;
+  --danger-muted: #9e6a6a;
+
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+  --space-20: 5rem;
+  --space-24: 6rem;
+  --space-32: 8rem;
+  --space-40: 10rem;
+
+  --radius-sm: 0.5rem;
+  --radius-md: 0.875rem;
+  --radius-lg: 1.25rem;
+  --radius-xl: 1.75rem;
+  --radius-2xl: 2.125rem;
+  --radius-3xl: 2.75rem;
+  --radius-4xl: 3.5rem;
+  --radius-card: 2rem;
+  --radius-full: 999px;
+
+  --text-hero-display: clamp(3.8rem, 8vw, 7.4rem);
+  --text-page-title: clamp(2.75rem, 4.4vw, 4.75rem);
+  --text-section-title: clamp(1.95rem, 3.2vw, 3.25rem);
+  --text-card-title-lg: 1.85rem;
+  --text-card-title: 1.3rem;
+  --text-card-title-sm: 1.125rem;
+  --text-body-lg: 1.16rem;
+  --text-body-base: 1rem;
+  --text-body-sm: 0.9375rem;
+  --text-meta: 0.78rem;
+  --text-eyebrow: 0.7rem;
+
+  --tracking-tight: -0.032em;
+  --tracking-normal: 0em;
+  --tracking-wide: 0.04em;
+  --tracking-wider: 0.11em;
+  --tracking-meta: 0.28em;
+
+  --leading-tight: 0.94;
+  --leading-snug: 1.12;
+  --leading-normal: 1.55;
+  --leading-relaxed: 1.7;
+
+  --shadow-sm: 0 10px 24px rgba(0, 0, 0, 0.18);
+  --shadow-md: 0 18px 46px rgba(0, 0, 0, 0.28);
+  --shadow-lg: 0 28px 80px rgba(0, 0, 0, 0.38);
+  --shadow-xl: 0 36px 120px rgba(0, 0, 0, 0.5);
+  --shadow-panel:
+    0 1px 0 rgba(246, 241, 232, 0.04) inset,
+    0 0 0 1px rgba(182, 197, 219, 0.08),
+    0 20px 52px rgba(0, 0, 0, 0.3);
+  --shadow-floating:
+    0 1px 0 rgba(246, 241, 232, 0.06) inset,
+    0 0 0 1px rgba(182, 197, 219, 0.1),
+    0 28px 80px rgba(0, 0, 0, 0.42);
+  --shadow-hero-card:
+    0 1px 0 rgba(246, 241, 232, 0.08) inset,
+    0 0 0 1px rgba(182, 197, 219, 0.12),
+    0 36px 96px rgba(0, 0, 0, 0.46);
+  --shadow-luminous:
+    0 0 0 1px rgba(214, 227, 243, 0.08),
+    0 28px 76px rgba(0, 0, 0, 0.44),
+    0 0 58px rgba(74, 121, 202, 0.1);
+  --shadow-glass:
+    0 1px 0 rgba(246, 241, 232, 0.04) inset,
+    0 0 0 1px rgba(182, 197, 219, 0.08),
+    0 24px 64px rgba(0, 0, 0, 0.32);
+  --shadow-glass-featured:
+    0 1px 0 rgba(246, 241, 232, 0.08) inset,
+    0 0 0 1px rgba(214, 227, 243, 0.14),
+    0 36px 120px rgba(0, 0, 0, 0.48);
+
+  --blur-sm: 8px;
+  --blur-md: 12px;
+  --blur-lg: 16px;
+  --blur-xl: 24px;
+  --blur-2xl: 34px;
+  --blur-3xl: 56px;
+
+  --duration-fast: 180ms;
+  --duration-base: 300ms;
+  --duration-slow: 620ms;
+  --duration-slower: 840ms;
+  --duration-ambient: 5s;
+
+  --ease-standard: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-calm: cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  --ease-entry: cubic-bezier(0.16, 1, 0.3, 1);
+
+  --container-shell: 1320px;
+  --container-wide: 1520px;
+  --container-reading: 780px;
+
+  --depth-bg: 0;
+  --depth-env: 18;
+  --depth-anchor: 40;
+  --depth-panel-far: 16;
+  --depth-panel-mid: 34;
+  --depth-panel-near: 56;
+  --depth-copy: 68;
+  --depth-overlay: 90;
+
+  --perspective-scene: 1600px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --duration-fast: 0ms;
+    --duration-base: 0ms;
+    --duration-slow: 0ms;
+    --duration-slower: 0ms;
+    --duration-ambient: 0ms;
+  }
+}

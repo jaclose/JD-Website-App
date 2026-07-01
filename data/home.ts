@@ -1,0 +1,186 @@
+import type { HeroCopy, HeroOrbitNode, HeroOrbitPath, HomeMovement } from "@/data/types";
+import { essays } from "@/data/essays";
+import { fieldNotes } from "@/data/fieldNotes";
+
+// Home-route content model for the hero scene and movement roadmap.
+/** Copy for the homepage hero intro. */
+export const homeHeroCopy: HeroCopy = {
+  eyebrow: "Movement 1",
+  title: "A sanctuary for inquiry, discipline, and becoming.",
+  description:
+    "The crescent moon is the anchor. A few refined orbit paths open into orientation, essays, dispatches, and the tree.",
+  guidance: "Choose a path to begin, or continue below.",
+};
+
+/** SVG orbit definitions used by the homepage hero scene. */
+export const homeHeroOrbitPaths: HeroOrbitPath[] = [
+  {
+    id: "primary",
+    plane: "back",
+    radiusX: 244,
+    radiusY: 182,
+    rotation: -14,
+    startAngle: 0,
+    endAngle: 360,
+    strokeWidth: 1.18,
+    opacity: 0.26,
+    accent: "silver",
+  },
+  {
+    id: "outer",
+    plane: "front",
+    radiusX: 330,
+    radiusY: 248,
+    rotation: 12,
+    startAngle: 196,
+    endAngle: 28,
+    strokeWidth: 1.04,
+    opacity: 0.18,
+    accent: "silver",
+    dashArray: "6 11",
+  },
+  {
+    id: "halo",
+    plane: "back",
+    radiusX: 164,
+    radiusY: 120,
+    rotation: -10,
+    startAngle: 214,
+    endAngle: 18,
+    strokeWidth: 0.94,
+    opacity: 0.14,
+    accent: "gold",
+  },
+];
+
+/** Interactive orbit nodes that connect the hero scene to site destinations. */
+export const homeHeroOrbitNodes: HeroOrbitNode[] = [
+  {
+    id: "start-here",
+    eyebrow: "Orientation",
+    title: "Start Here",
+    description: "Enter the calmer orientation chamber and learn what this space is for.",
+    href: "#identity",
+    navigationKind: "section",
+    accent: "gold",
+    orbitId: "outer",
+    plane: "front",
+    angle: 210,
+    icon: "sparkles",
+    drift: { amplitudeX: 4, amplitudeY: 3, speed: 0.76, phase: 0.35 },
+    depth: "near",
+  },
+  {
+    id: "recent-essay",
+    eyebrow: "Read",
+    title: "Essays",
+    description:
+      essays[0]?.title ?? essays[0]?.subtitle ?? essays[0]?.summaryLine ?? "Featured reading",
+    href: "/read",
+    navigationKind: "route",
+    accent: "blue",
+    orbitId: "primary",
+    plane: "back",
+    angle: 324,
+    icon: "book-open",
+    drift: { amplitudeX: 3.5, amplitudeY: 2.75, speed: 0.84, phase: 1.2 },
+    depth: "mid",
+  },
+  {
+    id: "current-dispatch",
+    eyebrow: "Dispatches",
+    title: "Dispatches",
+    description: fieldNotes[0]?.title ?? fieldNotes[0]?.shortBody ?? "Current dispatch",
+    href: "/read#field-notes",
+    navigationKind: "route",
+    accent: "gold",
+    orbitId: "outer",
+    plane: "front",
+    angle: 20,
+    icon: "notebook",
+    drift: { amplitudeX: 3.2, amplitudeY: 2.5, speed: 0.8, phase: 2.1 },
+    depth: "near",
+    visibility: "tablet-up",
+    secondary: true,
+  },
+  {
+    id: "idea-map",
+    eyebrow: "Explore",
+    title: "Tree",
+    description: "Step into the living idea map and move through roots, branches, and active themes.",
+    href: "/explore",
+    navigationKind: "route",
+    accent: "silver",
+    orbitId: "primary",
+    plane: "back",
+    angle: 146,
+    icon: "compass",
+    drift: { amplitudeX: 3.75, amplitudeY: 2.9, speed: 0.72, phase: 3.3 },
+    depth: "mid",
+  },
+];
+
+/** Roadmap of the planned home-page movements. */
+export const homeMovements: HomeMovement[] = [
+  {
+    id: "landing-chamber",
+    eyebrow: "Movement 1",
+    title: "Crescent moon landing chamber",
+    description: "Centered moon anchor, orbiting entry points, spatial motion, and a guided first impression.",
+    status: "live",
+  },
+  {
+    id: "identity",
+    eyebrow: "Movement 2",
+    title: "Orientation / what this space is",
+    description: "A calmer chapter that explains the thought brand, writing practice, and disciplined world behind the site.",
+    status: "next",
+    href: "#identity",
+    sectionId: "identity",
+  },
+  {
+    id: "featured-writing",
+    eyebrow: "Movement 3",
+    title: "Featured writing / most recent essay",
+    description: "A more editorial reading chapter centered around one primary piece and one supporting dispatch.",
+    status: "planned",
+    href: "#featured-writing",
+    sectionId: "featured-writing",
+  },
+  {
+    id: "idea-map",
+    eyebrow: "Movement 4",
+    title: "Living tree / idea map",
+    description: "A future redesign of the symbolic tree as a more convincing, navigable thinking structure.",
+    status: "planned",
+    href: "#idea-map",
+    sectionId: "idea-map",
+  },
+  {
+    id: "current-work",
+    eyebrow: "Movement 5",
+    title: "Current work / build / research",
+    description: "Current pursuits, active work, research threads, and systems under construction.",
+    status: "planned",
+    href: "#current-work",
+    sectionId: "current-work",
+  },
+  {
+    id: "journal-return",
+    eyebrow: "Movement 6",
+    title: "Journal / return / participation",
+    description: "Reflective pathways, saved trails, and the future participation layer of the platform.",
+    status: "planned",
+    href: "#journal-return",
+    sectionId: "journal-return",
+  },
+  {
+    id: "exit-credo",
+    eyebrow: "Movement 7",
+    title: "Footer / credo / exit",
+    description: "A careful close that repeats the promise of return and gives the site its final cadence.",
+    status: "planned",
+    href: "#newsletter",
+    sectionId: "newsletter",
+  },
+];
